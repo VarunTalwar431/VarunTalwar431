@@ -8,7 +8,6 @@ I'm a third-year Computer Science student passionate about software engineering,
 - 🏆 Dean's List & Honor Roll (2025–2026)
 - 💻 Interested in Software Engineering, Android Development, and Machine Learning
 - 🧠 Exploring Deep Learning, Computer Vision, and Artificial Intelligence
-- 🌱 Currently strengthening my Data Structures & Algorithms skills, particularly Greedy Algorithms and Dynamic Programming.
 
 ## 🛠️ Technical Skills
 **Programming Languages**
@@ -42,7 +41,6 @@ Object-Oriented Programming (OOP) • UML • Unit Testing • Integration Testi
 
 - Advanced Machine Learning
 - Deep Learning and Computer Vision
-
 ---
 
 ## 🤝 Let's Connect!
