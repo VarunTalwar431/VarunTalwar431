@@ -37,6 +37,8 @@ I'm a third-year Computer Science student passionate about software engineering,
 **Software Engineering**
 ![OOP](https://img.shields.io/badge/OOP-00599C?style=for-the-badge)
 ![UML](https://img.shields.io/badge/UML-6A5ACD?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Testing-2E8B57?style=for-the-badge)
+![Integration](https://img.shields.io/badge/Integration-228B22?style=for-the-badge)
 ![Sequence Diagrams](https://img.shields.io/badge/Sequence--Diagrams-7952B3?style=for-the-badge)
 
 
