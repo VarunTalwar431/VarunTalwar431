@@ -40,17 +40,8 @@ Object-Oriented Programming (OOP) • UML • Unit Testing • Integration Testi
 
 ## 📚 Currently Learning
 
-- Data Structures & Algorithms
 - Advanced Machine Learning
 - Deep Learning and Computer Vision
-- Software Engineering
-
----
-
-## 🌐 Languages
-
-- English — Fluent
-- French — Intermediate
 
 ---
 
