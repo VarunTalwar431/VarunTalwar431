@@ -38,31 +38,6 @@ I'm a third-year Computer Science student passionate about software engineering,
 **Software Engineering**
 Object-Oriented Programming (OOP) • UML • Unit Testing • Integration Testing • Sequence Diagrams
 
-## 🚀 Featured Projects
-
-### 🧠 Deep Learning for Image Classification
-**CMPUT 328 | Fall 2026**
-
-*Python, PyTorch, TorchVision, Google Colab*
-
-- Implemented Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) for image classification using CIFAR-10.
-- Developed model training and evaluation pipelines using 45,000 training, 5,000 validation, and 10,000 testing images.
-- Applied transfer learning, linear probing, LoRA, and full fine-tuning to pretrained vision models.
-- Compared CNN and ViT performance through visualization and classification evaluation.
-
-### 🏕️ Campsite Management Application
-**CMPUT 301 | Fall 2026**
-
-*Kotlin, Jetpack Compose, Firebase, Git, Figma*
-
-- Developed a multi-role Android application supporting entrants, campsite owners, and administrators.
-- Configured Firebase Authentication, Cloud Firestore, and Cloud Storage.
-- Established Firebase security rules and managed team access to backend resources.
-- Designed UI prototypes in Figma and implemented application interfaces using Jetpack Compose.
-- Applied Agile development principles through CI workflows, Git branching, pull requests, and iterative development.
-
----
-
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms
