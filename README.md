@@ -40,8 +40,6 @@ I'm a third-year Computer Science student passionate about software engineering,
 ![Testing](https://img.shields.io/badge/Testing-2E8B57?style=for-the-badge)
 ![Sequence Diagrams](https://img.shields.io/badge/Sequence--Diagrams-7952B3?style=for-the-badge)
 
-
-
 ## 📚 Currently Learning
 
 - Advanced Machine Learning
