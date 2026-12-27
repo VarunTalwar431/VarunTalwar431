@@ -40,11 +40,15 @@ I'm a third-year Computer Science student passionate about software engineering,
 ![Testing](https://img.shields.io/badge/Testing-2E8B57?style=for-the-badge)
 ![Sequence Diagrams](https://img.shields.io/badge/Sequence--Diagrams-7952B3?style=for-the-badge)
 
-## 📚 Currently Learning
+## 🚀 Featured Projects
 
-- Advanced Machine Learning
-- Deep Learning and Computer Vision
----
+### Campsite Management Application
+- Multi-role Android application built with Kotlin, Jetpack Compose, and Firebase.
+- Supports entrants, campsite owners, and administrators.
+
+### Deep Learning Projects
+- Implemented Fully Convolutional Networks (FCN), CNNs, and Vision Transformers.
+- Explored image classification, object detection, and generative models.
 
 ## 🤝 Let's Connect!
 
