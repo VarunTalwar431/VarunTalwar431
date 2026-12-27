@@ -35,7 +35,7 @@ I'm a third-year Computer Science student passionate about software engineering,
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
 
 **Software Engineering**
-![OOP](https://img.shields.io/badge/Object--Oriented_Programming-00599C?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-00599C?style=for-the-badge)
 ![UML](https://img.shields.io/badge/UML-6A5ACD?style=for-the-badge)
 ![Unit Testing](https://img.shields.io/badge/Unit_Testing-2E8B57?style=for-the-badge)
 ![Integration Testing](https://img.shields.io/badge/Integration_Testing-228B22?style=for-the-badge)
