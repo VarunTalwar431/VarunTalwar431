@@ -41,7 +41,6 @@ Object-Oriented Programming (OOP) • UML • Unit Testing • Integration Testi
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms
-- Greedy Algorithms and Dynamic Programming
 - Advanced Machine Learning
 - Deep Learning and Computer Vision
 - Software Engineering
