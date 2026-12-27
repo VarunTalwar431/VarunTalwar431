@@ -38,6 +38,8 @@ I'm a third-year Computer Science student passionate about software engineering,
 ![OOP](https://img.shields.io/badge/OOP-00599C?style=for-the-badge)
 ![UML](https://img.shields.io/badge/UML-6A5ACD?style=for-the-badge)
 ![Sequence Diagrams](https://img.shields.io/badge/Sequence--Diagrams-7952B3?style=for-the-badge)
+
+
 ## 📚 Currently Learning
 
 - Advanced Machine Learning
