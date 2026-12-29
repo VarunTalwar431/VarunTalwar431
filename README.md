@@ -57,18 +57,4 @@ I'm a third-year Computer Science student passionate about software engineering,
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vtalwar@ualberta.ca)
 
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VarunTalwar431&theme=tokyonight" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VarunTalwar431&theme=tokyonight" />
-</p>
-
-<h2 align="center">💻 Coding Statistics</h2>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VarunTalwar431&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VarunTalwar431&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 
