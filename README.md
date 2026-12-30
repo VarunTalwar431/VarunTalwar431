@@ -9,7 +9,7 @@ I'm a third-year Computer Science student passionate about software engineering,
 - 💻 Interested in Software Engineering, Android Development, and Machine Learning
 - 🧠 Exploring Deep Learning, Computer Vision, and Artificial Intelligence
 
-## 🛠️ Technical Skills
+##  Technical Skills
 **Programming Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -40,7 +40,7 @@ I'm a third-year Computer Science student passionate about software engineering,
 ![Testing](https://img.shields.io/badge/Testing-2E8B57?style=for-the-badge)
 ![Sequence Diagrams](https://img.shields.io/badge/Sequence--Diagrams-7952B3?style=for-the-badge)
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### Campsite Management Application
 - Multi-role Android application built with Kotlin, Jetpack Compose, and Firebase.
@@ -50,7 +50,7 @@ I'm a third-year Computer Science student passionate about software engineering,
 - Implemented Fully Convolutional Networks (FCN), CNNs, and Vision Transformers.
 - Explored image classification, object detection, and generative models.
 
-## 🤝 Let's Connect!
+##  Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-talwar-28a71a136)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VarunTalwar431)
