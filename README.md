@@ -1,13 +1,12 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Varun%20Talwar&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 </p> 
-# Hi there! 👋 I'm Varun Talwar
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Honors+Student;Aspiring+Software+Engineer;Android+%7C+Kotlin+%7C+Python;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
   </a>
 </p>
-
+# Hi there! 👋 I'm Varun Talwar
 🎓 **Computer Science Honors Student at the University of Alberta**
 
 I'm a third-year Computer Science student passionate about software engineering, machine learning, and building practical applications. I enjoy exploring new technologies, solving problems, and turning ideas into working software.
