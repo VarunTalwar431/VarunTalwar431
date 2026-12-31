@@ -34,7 +34,9 @@ Building software that makes a difference.
 
 $ _
 ```
-
+<p align="center">
+  <img src="YOUR_TERMINAL_GIF_URL" width="650" />
+</p>
 # Hi there! 👋 I'm Varun Talwar
 🎓 **Computer Science Honors Student at the University of Alberta**
 
