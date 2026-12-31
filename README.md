@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:222222,100:444444&height=200&section=header&text=Varun%20Talwar&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123451,100:2876A5&height=200&section=header&text=Varun%20Talwar&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
 </p>
 <p align="center">
   <a href="https://git.io/typing-svg">
