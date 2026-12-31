@@ -6,6 +6,35 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Honors+Student;Aspiring+Software+Engineer;Android+%7C+Kotlin+%7C+Python;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
   </a>
 </p>
+
+<div align="center">
+
+### 💻 varun@github:~$
+
+</div>
+
+```text
+$ whoami
+Varun Talwar
+
+$ education
+Computer Science Honors Student
+
+$ languages
+Python | Kotlin | Java | C++
+
+$ technologies
+Android | Jetpack Compose | Firebase | Git
+
+$ current_focus
+Data Structures & Algorithms
+
+$ goal
+Building software that makes a difference.
+
+$ _
+```
+
 # Hi there! 👋 I'm Varun Talwar
 🎓 **Computer Science Honors Student at the University of Alberta**
 
