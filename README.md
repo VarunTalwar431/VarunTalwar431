@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Varun%20Talwar&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+</p> 
 # Hi there! 👋 I'm Varun Talwar
 
 🎓 **Computer Science Honors Student at the University of Alberta**
