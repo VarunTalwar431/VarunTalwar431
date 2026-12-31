@@ -1,8 +1,7 @@
-```html
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123451,100:2876A5&height=220&section=header&text=Varun%20Talwar&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER&descSize=18&descAlignY=55&descColor=83CFFF" width="100%" />
 </p>
-```
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Honors+Student;Aspiring+Software+Engineer;Android+%7C+Kotlin+%7C+Python;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
